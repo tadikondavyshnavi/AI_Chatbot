@@ -1,0 +1,180 @@
+/* Premium Light Mode CSS for Streamlit */
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+
+/* General Background and Fonts */
+.stApp {
+    background-color: #F8FAFC !important;
+    background-image: radial-gradient(circle at 15% 50%, rgba(79, 70, 229, 0.04), transparent 25%),
+                      radial-gradient(circle at 85% 30%, rgba(139, 92, 246, 0.04), transparent 25%) !important;
+    font-family: 'Outfit', sans-serif !important;
+    color: #0F172A !important;
+}
+
+/* Sidebar styling */
+[data-testid="stSidebar"] {
+    background-color: #FFFFFF !important;
+    border-right: 1px solid rgba(0, 0, 0, 0.05) !important;
+    color: #475569 !important;
+}
+
+/* Sidebar Links */
+[data-testid="stSidebar"] a {
+    color: #475569 !important;
+    text-decoration: none !important;
+    transition: all 0.3s ease;
+}
+
+[data-testid="stSidebar"] a:hover {
+    color: #D84E55 !important;
+}
+
+/* Hide default Streamlit top padding and footer */
+.block-container {
+    padding-top: 2rem !important;
+    padding-bottom: 2rem !important;
+    max-width: 95% !important;
+}
+footer {visibility: hidden;}
+header {visibility: hidden;}
+
+/* KPI Custom Cards */
+.kpi-card {
+    background: #FFFFFF;
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    border-radius: 12px;
+    padding: 0.75rem 1rem;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.kpi-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    border-color: rgba(79, 70, 229, 0.2);
+}
+
+.kpi-title {
+    color: #64748B;
+    font-size: 0.85rem;
+    font-weight: 500;
+    margin-bottom: 0.1rem;
+    letter-spacing: 0.02em;
+}
+
+.kpi-value {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 0;
+    color: #0F172A;
+}
+
+.kpi-trend {
+    font-size: 0.8rem;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+}
+
+/* Status Pills */
+.status-pill {
+    padding: 0.3rem 0.85rem;
+    border-radius: 9999px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    display: inline-block;
+    border: 1px solid transparent;
+}
+
+.status-pill.blue { background-color: #EFF6FF; color: #2563EB; border-color: #BFDBFE; }
+.status-pill.green { background-color: #ECFDF5; color: #059669; border-color: #A7F3D0; }
+.status-pill.yellow { background-color: #FFFBEB; color: #D97706; border-color: #FDE68A; }
+.status-pill.red { background-color: #FEF2F2; color: #DC2626; border-color: #FECACA; }
+
+/* Sidebar Status Box */
+.sidebar-box {
+    background: #F8FAFC;
+    border-radius: 12px;
+    padding: 1.25rem;
+    margin-bottom: 1.25rem;
+    border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.sidebar-box-title {
+    color: #0F172A;
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 0.4rem;
+}
+
+.sidebar-box-content {
+    color: #475569;
+    font-size: 0.8rem;
+}
+
+.status-dot {
+    height: 8px;
+    width: 8px;
+    background-color: #10B981;
+    border-radius: 50%;
+    display: inline-block;
+    margin-right: 8px;
+}
+
+/* Quick Actions Cards */
+.action-card {
+    background: #FFFFFF;
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    border-radius: 12px;
+    padding: 1.25rem;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    height: 100%;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+}
+.action-card:hover {
+    border-color: rgba(79, 70, 229, 0.3);
+    transform: translateX(4px);
+    box-shadow: 0 4px 6px -1px rgba(79, 70, 229, 0.1);
+}
+
+.action-icon-bg {
+    background: #EEF2FF;
+    border-radius: 10px;
+    padding: 0.85rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 1.25rem;
+    border: 1px solid rgba(79, 70, 229, 0.1);
+}
+
+/* Buttons overriding */
+.stButton > button {
+    background: linear-gradient(135deg, #D84E55 0%, #7C3AED 100%) !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 8px !important;
+    font-weight: 500 !important;
+    transition: all 0.3s ease !important;
+    box-shadow: 0 2px 4px rgba(79, 70, 229, 0.2) !important;
+}
+.stButton > button:hover {
+    transform: translateY(-1px) !important;
+    box-shadow: 0 4px 6px rgba(79, 70, 229, 0.3) !important;
+}
+
+/* Removing default table borders for clean look */
+[data-testid="stDataFrame"] {
+    border: none !important;
+}
+
+/* Light Mode Overrides for text and standard containers */
+p, h1, h2, h3, h4, h5, h6, .markdown-text-container {
+    color: #0F172A !important;
+}

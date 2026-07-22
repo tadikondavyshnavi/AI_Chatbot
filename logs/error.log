@@ -1,0 +1,7 @@
+2026-07-17 18:27:43.442 | ERROR    | llm.ollama_client:generate:33 - Ollama API request failed: 404 Client Error: Not Found for url: http://localhost:11434/api/generate
+2026-07-17 18:28:26.787 | ERROR    | llm.ollama_client:generate:33 - Ollama API request failed: 404 Client Error: Not Found for url: http://localhost:11434/api/generate
+2026-07-17 18:36:49.045 | ERROR    | llm.ollama_client:generate:33 - Ollama API request failed: 404 Client Error: Not Found for url: http://localhost:11434/api/generate
+2026-07-17 18:37:02.414 | ERROR    | llm.ollama_client:generate:33 - Ollama API request failed: 404 Client Error: Not Found for url: http://localhost:11434/api/generate
+2026-07-17 18:37:49.448 | ERROR    | llm.ollama_client:generate:33 - Ollama API request failed: 404 Client Error: Not Found for url: http://localhost:11434/api/generate
+2026-07-17 18:37:51.562 | ERROR    | llm.ollama_client:generate:33 - Ollama API request failed: 404 Client Error: Not Found for url: http://localhost:11434/api/generate
+2026-07-21 20:08:16.677 | ERROR    | llm.groq_client:generate:40 - Groq API request failed: 400 Client Error: Bad Request for url: https://api.groq.com/openai/v1/chat/completions

@@ -1,0 +1,127 @@
+1. Company Overview & Contact
+Kickstack Bus is an online intercity bus ticket booking platform (similar to RedBus) that lets travelers search,
+compare, and book bus tickets across multiple bus operators from a single app and website.
+Q: What is Kickstack Bus?
+A: Kickstack Bus is an online bus ticket aggregator and booking platform. Customers can search buses
+between cities, compare seat types, prices and timings across multiple operators, and book tickets instantly
+through the website or mobile app.
+Q: How can I contact Kickstack Bus customer support?
+A: Customers can reach support via the in-app Help & Support chat, email at support@kickstackbus.in, or
+the toll-free helpline 1800-XXX-XXXX, available every day from 6:00 AM to 11:00 PM IST.
+Q: Does Kickstack Bus operate its own buses?
+A: No. Kickstack Bus is a ticketing aggregator that partners with registered private and state-run bus
+operators. The actual travel service is provided by the respective bus operator; Kickstack Bus facilitates
+booking, payment, and customer support.
+Q: In which countries/regions does Kickstack Bus operate?
+A: Kickstack Bus currently operates across India, connecting major metro cities, state capitals, and
+tier-2/tier-3 towns through partner bus operators.
+
+2. Booking Process & Platform Usage
+Q: How do I book a bus ticket on Kickstack Bus?
+A: Open the Kickstack Bus app or website, enter the source city, destination city, and date of travel, then tap
+Search Buses. Select a bus from the results, choose your seat(s) from the seat layout, enter passenger
+details, choose a boarding and dropping point, and complete payment to confirm the booking.
+Q: Do I need to create an account to book a ticket?
+A: Customers can book as a guest using just a mobile number and OTP verification. Creating a free account
+additionally allows saving passenger details, viewing booking history, and faster rebooking.
+Q: How do I choose a seat?
+A: After selecting a bus, an interactive seat map is shown with available (green), sold (grey), and ladies-only
+(pink) seats. Tap a seat to select it; pricing per seat type (sleeper, semi-sleeper, seater, AC/non-AC) is
+shown next to the seat map.
+Q: How will I receive my ticket after booking?
+A: A confirmed e-ticket is sent instantly via SMS and email, and is also available under 'My Bookings' in the
+app. The e-ticket includes a boarding pass, operator name, seat number, boarding point, and a QR code for
+verification by the bus conductor.
+Q: Can I book tickets for someone else?
+A: Yes. During booking, passenger name, age, and gender can be entered for each seat, independent of the
+account holder's own details.
+Q: Is mobile OTP verification mandatory?
+A: Yes, OTP verification of the mobile number is required to confirm every booking, as tickets and trip
+updates are sent to that number.
+Q: Can I modify passenger details after booking?
+A: Minor corrections such as passenger name spelling or age can typically be edited from 'My Bookings' up
+to a few hours before departure, subject to the operator's policy. Seat or date changes require cancellation
+and rebooking, or use of the reschedule option where available.
+
+3. Routes, Cities & Schedules
+Kickstack Bus covers a wide network of intercity routes through partner operators. Below is a sample list of
+frequently booked routes — this table should be replaced with the live route list.
+Route Approx. Duration Bus Types Available First / Last Departure
+Hyderabad -> Bengaluru 8-9 hrs Sleeper, Semi-Sleeper, AC Seater 6:00 PM / 11:30 PM
+Hyderabad -> Vijayawada 5-6 hrs AC Seater, Non-AC Seater 5:00 AM / 11:00 PM
+Hyderabad -> Chennai 10-11 hrs Sleeper, AC Sleeper 7:00 PM / 9:30 PM
+Bengaluru -> Chennai 6-7 hrs AC Seater, Sleeper 10:00 PM / 11:45 PM
+Vijayawada -> Visakhapatnam 6-7 hrs AC Sleeper, Semi-Sleeper 8:00 PM / 10:30 PM
+Q: How do I check bus timings for a route?
+A: Enter the source and destination cities with the travel date on the search page; all available buses are
+listed sorted by departure time by default, with filters for AC/Non-AC, price, boarding point, and operator
+rating.
+Q: Can I filter buses by seat type or amenities?
+A: Yes. Filters are available for Sleeper, Semi-Sleeper, Seater, AC/Non-AC, single-seat availability for
+women travelers, and amenities such as charging points, blankets, and live tracking.
+Q: Is live bus tracking available?
+A: For buses fitted with GPS by the operator, live tracking is available under 'Track My Bus' in the booking
+details, showing real-time location and estimated arrival at each stop.
+
+4. Pricing, Offers & Payment Methods
+Q: How is the ticket price calculated?
+A: Ticket price is set by the bus operator based on seat type, route, demand, and travel date. Kickstack Bus
+displays the final price inclusive of applicable taxes before payment; no hidden charges are added at
+checkout.
+Q: What payment methods are accepted?
+A: Kickstack Bus accepts UPI, debit/credit cards, net banking, and popular wallets. Cash on boarding is not
+supported; full payment is required to confirm a booking.
+Q: Are there discounts or promo codes?
+A: Kickstack Bus periodically offers promo codes for first-time users, festive-season travel, and partner bank
+card discounts. Active offers are shown on the Offers page and can be applied at checkout before payment.
+Q: Will I get an invoice for my booking?
+A: Yes, a tax invoice is generated automatically and sent via email along with the e-ticket, and can also be
+downloaded from 'My Bookings'.
+Q: What happens if payment is deducted but booking fails?
+A: If an amount is deducted but the ticket is not confirmed, the amount is automatically refunded to the
+original payment source within 5-7 business days. Customers can also raise this with support using the
+transaction ID for faster resolution.
+
+5. Cancellation, Refund & Rescheduling Policy
+Q: How do I cancel a ticket?
+A: Go to 'My Bookings', select the ticket, and tap Cancel Ticket. Cancellation charges (if any) are shown
+before confirming, based on how close to departure the cancellation is made.
+Time Before Departure Cancellation Charge
+More than 24 hours 10% of ticket fare
+12 - 24 hours 25% of ticket fare
+4 - 12 hours 50% of ticket fare
+Less than 4 hours Non-refundable
+Q: How long does a refund take?
+A: Approved refunds are processed to the original payment method within 5-7 business days, depending on
+the customer's bank or payment provider.
+Q: Can I reschedule my ticket instead of cancelling?
+A: Where the operator supports it, tickets can be rescheduled to a different date or bus one time free of
+charge up to 6 hours before departure, subject to seat availability; otherwise standard cancellation charges
+apply.
+Q: What if the bus is cancelled by the operator?
+A: If a trip is cancelled by the bus operator, affected passengers are notified via SMS/email and are eligible
+for a full refund or, where available, a free rebooking on an alternate bus.
+Q: What if the bus is delayed or breaks down?
+A: In case of significant delay or breakdown, Kickstack Bus support coordinates with the operator for
+alternate arrangements where possible. Passengers can also contact support for compensation as per the
+operator's policy.
+Q: I missed my bus. Can I get a refund?
+A: No-show cases (missing the bus at the boarding point) are generally non-refundable, as per standard
+policy, since the seat was held exclusively for the passenger.
+
+6. Boarding, Safety & Miscellaneous
+Q: Where do I board the bus?
+A: The exact boarding point address and a map link are shared in the e-ticket and via SMS reminder roughly
+2 hours before departure. Passengers should reach the boarding point at least 15 minutes early.
+Q: Is ID proof required while boarding?
+A: Yes, passengers must carry a valid government-issued photo ID (Aadhaar, PAN, Driving License,
+Passport, or Voter ID) matching the name on the ticket.
+Q: Is there a luggage limit?
+A: Most operators allow one main bag (up to ~15 kg) and one small handbag per passenger free of charge;
+excess or oversized luggage may incur additional charges payable directly to the operator.
+Q: Can I travel with infants or children?
+A: Infants below a certain age (typically 2-3 years, varies by operator) can travel free without a separate seat
+if seated on a guardian's lap; a full-fare ticket is required for a separate seat.
+Q: How do I give feedback or report an issue with an operator?
+A: After trip completion, a rating and feedback prompt is shown in the app. Issues can also be raised anytime
+via Help & Support with the booking ID for investigation and follow-up with the operator.
